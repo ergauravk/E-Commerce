@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@400;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+	--ink: #0b0c10;
+	--sand: #f5f2eb;
+	--coral: #f26a4b;
+	--ocean: #1e2a44;
+	--mint: #9de7d7;
+	--glow: rgba(242, 106, 75, 0.2);
+	--berry: #7a2f5b;
+	--sun: #f7c447;
+	--sky: #8bd0ff;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	font-family: "Space Grotesk", sans-serif;
+	color: var(--ink);
+	background: radial-gradient(circle at top, #fff6ef 0%, #f5f2eb 40%, #f0e9dd 100%);
+	min-height: 100vh;
+}
+
+h1, h2, h3 {
+	font-family: "Fraunces", serif;
+}
+
+.app-shell {
+	min-height: 100vh;
+	background: linear-gradient(145deg, rgba(245, 242, 235, 0.9), rgba(237, 230, 220, 0.9));
+}
+
+.glass-panel {
+	background: rgba(255, 255, 255, 0.8);
+	border: 1px solid rgba(12, 12, 12, 0.06);
+	box-shadow: 0 20px 45px rgba(17, 24, 39, 0.08);
+	backdrop-filter: blur(14px);
+}
+
+.headline {
+	color: var(--ocean);
+}
+
+.accent-button {
+	background: linear-gradient(120deg, #f26a4b, #f6b36b);
+	color: white;
+}
+
+.accent-button:hover {
+	filter: brightness(1.05);
+}
+
+.soft-ring {
+	box-shadow: 0 0 0 6px var(--glow);
+}
+
+.badge-berry {
+	background: linear-gradient(120deg, #7a2f5b, #b65086);
+	color: #fff;
+}
+
+.badge-sun {
+	background: linear-gradient(120deg, #f7c447, #f28c28);
+	color: #1f1c16;
+}
+
+.badge-sky {
+	background: linear-gradient(120deg, #8bd0ff, #5b8cff);
+	color: #0f172a;
+}
